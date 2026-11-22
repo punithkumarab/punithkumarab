@@ -22,36 +22,36 @@ I enjoy converting ideas into useful projects, improving my programming skills, 
 
 An AI-related application designed to provide an interactive and helpful user experience.
 
-- Repository: [View Project](https://github.com/punithkumar0927-ctrl/humantalk-ai)
+- Repository: [View Project](https://github.com/punithkumarab/humantalk-ai)
 - Technologies: Python, AI, Web Development
 
 ### LandslideAI
 
 A machine-learning project focused on landslide-related prediction or analysis.
 
-- Repository: [View Project](https://github.com/punithkumar0927-ctrl/my-LandslideAI)
+- Repository: [View Project](https://github.com/punithkumarab/my-LandslideAI)
 - Technologies: Python, Machine Learning, Data Analysis
 
 ### Iris Classification
 
 A classification project that predicts iris flower categories using machine-learning techniques.
 
-- Repository: [View Project](https://github.com/punithkumar0927-ctrl/IrisClassification)
+- Repository: [View Project](https://github.com/punithkumarab/IrisClassification)
 - Technologies: Python, Machine Learning, Scikit-learn
 
 ### Unemployment Analysis
 
 A data-analysis project exploring unemployment-related information and trends.
 
-- Repository: [View Project](https://github.com/punithkumar0927-ctrl/UnemploymentAnalysis)
+- Repository: [View Project](https://github.com/punithkumarab/UnemploymentAnalysis)
 - Technologies: Python, Pandas, Data Visualization
 
 ### Personal Portfolio
 
 My personal portfolio website containing my skills, projects, and contact information.
 
-- Repository: [View Portfolio Repository](https://github.com/punithkumar0927-ctrl/Punith_Kumar_Portfolio_Netlify)
-- Live Website: [Visit Portfolio](YOUR_PORTFOLIO_LINK)
+- Repository: [View Portfolio Repository](https://github.com/punithkumarab/Punith_Kumar_Portfolio_Netlify)
+- Live Website: [Visit Portfolio](https://punithkumarab.github.io/Punith_Kumar_Portfolio_Netlify/)
 
 ## 🛠️ Technical Skills
 
@@ -104,10 +104,10 @@ My personal portfolio website containing my skills, projects, and contact inform
 
 ## 📫 Connect With Me
 
-- Portfolio: [YOUR_PORTFOLIO_LINK](https://punithkumar0927-ctrl.github.io/Punith_Kumar_Portfolio_Netlify/)
+- Portfolio: [Visit Portfolio](https://punithkumarab.github.io/Punith_Kumar_Portfolio_Netlify/)
 - LinkedIn: [Punith Kumar](https://www.linkedin.com/in/punithkumarab/)
-- Email: punithkumar0927@gmail.com
-- GitHub: [@punithkumar0927-ctrl](https://github.com/punithkumar0927-ctrl)
+- Email: [punithkumar0927@gmail.com](mailto:punithkumar0927@gmail.com)
+- GitHub: [@punithkumarab](https://github.com/punithkumarab)
 
 ## ⭐ Career Objective
 
