@@ -78,64 +78,175 @@ I enjoy turning ideas into practical, user-friendly technology products—especi
 
 ---
 
-## 🌐 Live Projects
-
-### AI & Machine Learning
-
-| Project | Live Demo | GitHub |
-|---|---|---|
-| 🍃 **Mulberry Leaf Disease Classifier** | [Open App](https://mulberry-leaf-disease-classifier.onrender.com/) | [Repository](https://github.com/punithkumarab/Mulberry-Leaf-Disease-Classifier) |
-| 🛡️ **CropShield AI** | — | [Repository](https://github.com/punithkumarab/CropShield-AI_2_) |
-| ⛰️ **Landslide AI** | [Open App](https://my-landslide-ai-cuqg.vercel.app/) | [Repository](https://github.com/punithkumarab/my-LandslideAI) |
-| 🩺 **MediScan AI** | [Open App](https://mediscan-ai-cdrv.vercel.app/) | — |
-| 🏥 **Health Cost Navigator** | [Open App](https://health-cost-navigator-ivory.vercel.app/) | — |
-
-### Data, Web & Analytics
-
-| Project | Live Demo | GitHub |
-|---|---|---|
-| 🌸 **Iris Classification** | — | [Repository](https://github.com/punithkumarab/IrisClassification) |
-| 📈 **Unemployment Analysis** | — | [Repository](https://github.com/punithkumarab/UnemploymentAnalysis) |
-| 🎧 **Vireo Audio Support Analytics** | — | [Repository](https://github.com/punithkumar0927-ctrl/vireo-audio-support-analytics) |
-| 🏙️ **Intelligent Civic Governance System** | [Open App](https://intelligent-civic-governance-system-xi.vercel.app/) | — |
-| 🌐 **New Liard** | [Open App](https://new-liard-eight-96.vercel.app/) | — |
-
-### Portfolio
-
-| Project | Live Demo |
-|---|---|
-| 💼 **Punith Kumar AI Portfolio** | [Open Portfolio](https://punith-kumar-ai-portfolio.vercel.app/) |
-| 🎨 **Portfolio Website** | [Open Portfolio](https://portfolionetlify-woad.vercel.app/) |
-
----
-
 ## 🚀 Featured Projects
 
 <div align="center">
 
+### 🤖 AI & Machine Learning
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🍃 Mulberry Leaf Disease Classifier
+An AI-powered web application that classifies mulberry leaf diseases from images, helping support early crop-health detection.
+
+**Tech:** Python · Machine Learning · Computer Vision · Streamlit
+
+<a href="https://mulberry-leaf-disease-classifier.onrender.com/">
+  <img src="https://img.shields.io/badge/🚀_Live_Demo-Visit_App-FF69B4?style=for-the-badge" alt="Live Demo"/>
+</a>
 <a href="https://github.com/punithkumarab/Mulberry-Leaf-Disease-Classifier">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=punithkumarab&repo=Mulberry-Leaf-Disease-Classifier&theme=radical&border_color=EF93C4" alt="Mulberry Leaf Disease Classifier"/>
+  <img src="https://img.shields.io/badge/💻_GitHub-View_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
-<a href="https://github.com/punithkumarab/CropShield-AI_2_">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=punithkumarab&repo=CropShield-AI_2_&theme=radical&border_color=EF93C4" alt="CropShield AI"/>
-</a>
+</td>
+<td width="50%" valign="top">
 
+### ⛰️ Landslide AI
+A machine-learning-based system designed to analyze landslide-related data and support risk awareness and decision-making.
+
+**Tech:** Python · Machine Learning · Data Analysis · Web Application
+
+<a href="https://my-landslide-ai-cuqg.vercel.app/">
+  <img src="https://img.shields.io/badge/🚀_Live_Demo-Visit_App-FF69B4?style=for-the-badge" alt="Live Demo"/>
+</a>
 <a href="https://github.com/punithkumarab/my-LandslideAI">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=punithkumarab&repo=my-LandslideAI&theme=radical&border_color=EF93C4" alt="LandslideAI"/>
+  <img src="https://img.shields.io/badge/💻_GitHub-View_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🩺 MediScan AI
+An AI-assisted healthcare application focused on intelligent medical analysis and user-friendly health insights.
+
+**Tech:** Python · AI · Web Development · UI/UX
+
+<a href="https://mediscan-ai-cdrv.vercel.app/">
+  <img src="https://img.shields.io/badge/🚀_Live_Demo-Visit_App-FF69B4?style=for-the-badge" alt="Live Demo"/>
+</a>
+<a href="https://github.com/punithkumarab/Mediscan_AI">
+  <img src="https://img.shields.io/badge/💻_GitHub-View_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🏥 Health Cost Navigator
+A data-driven application that helps users explore and understand healthcare cost-related information through an interactive interface.
+
+**Tech:** Python · Data Analytics · Visualization · Web Development
+
+<a href="https://health-cost-navigator-ivory.vercel.app/">
+  <img src="https://img.shields.io/badge/🚀_Live_Demo-Visit_App-FF69B4?style=for-the-badge" alt="Live Demo"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+### 🌐 Web & Applied AI
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏙️ Intelligent Civic Governance System
+A civic-tech platform built to improve governance workflows through intelligent, data-oriented digital solutions.
+
+**Tech:** Python · AI · Web Development · Data Processing
+
+<a href="https://intelligent-civic-governance-system-xi.vercel.app/">
+  <img src="https://img.shields.io/badge/🚀_Live_Demo-Visit_App-FF69B4?style=for-the-badge" alt="Live Demo"/>
+</a>
+<a href="https://github.com/punithkumarab/Intelligent-Civic-Governance-System">
+  <img src="https://img.shields.io/badge/💻_GitHub-View_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 AI Thought Card
+An interactive AI-powered application designed to generate creative, thoughtful, and engaging content experiences.
+
+**Tech:** Generative AI · Web Development · JavaScript
+
+<a href="https://github.com/punithkumarab/AI_THOUGHT_CARD">
+  <img src="https://img.shields.io/badge/💻_GitHub-View_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 My First AI Agent
+A hands-on AI agent project exploring autonomous task handling, tool usage, and intelligent workflow automation.
+
+**Tech:** AI Agents · TypeScript · Python · APIs
+
+<a href="https://github.com/punithkumarab/FREE_CODE-MY_FIRST_AI_AGENT">
+  <img src="https://img.shields.io/badge/💻_GitHub-View_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 💼 Punith Kumar AI Portfolio
+A personal portfolio showcasing my AI/ML projects, technical skills, experience, and live applications.
+
+**Tech:** HTML · CSS · JavaScript · AI · Web Development
+
+<a href="https://punith-kumar-ai-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/🚀_Live_Demo-Visit_Portfolio-FF69B4?style=for-the-badge" alt="Live Demo"/>
+</a>
+<a href="https://github.com/punithkumarab/PunithKumar-AI-Portfolio">
+  <img src="https://img.shields.io/badge/💻_GitHub-View_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+### 📊 Data Science & Analytics
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌸 Iris Classification
+A classic machine-learning classification project that predicts iris flower species using supervised learning techniques.
+
+**Tech:** Python · Scikit-learn · Pandas · Machine Learning
 
 <a href="https://github.com/punithkumarab/IrisClassification">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=punithkumarab&repo=IrisClassification&theme=radical&border_color=EF93C4" alt="Iris Classification"/>
+  <img src="https://img.shields.io/badge/💻_GitHub-View_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
+
+</td>
+<td width="50%" valign="top">
+
+### 📈 Unemployment Analysis
+An exploratory data-analysis project analyzing unemployment trends through visualizations and statistical insights.
+
+**Tech:** Python · Pandas · Matplotlib · Data Visualization
 
 <a href="https://github.com/punithkumarab/UnemploymentAnalysis">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=punithkumarab&repo=UnemploymentAnalysis&theme=radical&border_color=EF93C4" alt="Unemployment Analysis"/>
+  <img src="https://img.shields.io/badge/💻_GitHub-View_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
-<a href="https://github.com/punithkumar0927-ctrl/vireo-audio-support-analytics">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=punithkumar0927-ctrl&repo=vireo-audio-support-analytics&theme=radical&border_color=EF93C4" alt="Vireo Audio Support Analytics"/>
-</a>
+</td>
+</tr>
+</table>
 
 </div>
 
