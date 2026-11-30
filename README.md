@@ -329,7 +329,7 @@ An exploratory data-analysis project analyzing unemployment trends through visua
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=punithkumarab&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Graph" alt="GitHub Activity Graph"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=punithkumarab&theme=radical&hide_border=true" alt="GitHub Activity Graph"/>
 
 </div>
 
