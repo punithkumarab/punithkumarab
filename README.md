@@ -4,7 +4,6 @@
 
 <div align="center">
 
-<!-- Responsive GitHub Banner -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=230&color=gradient&customColorList=12,20,24&text=PUNITH%20KUMAR%20AB&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Machine%20Learning%20%7C%20Python%20Developer&descSize=16&descAlignY=58&animation=fadeIn">
   <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=230&color=gradient&customColorList=12,20,24&text=PUNITH%20KUMAR%20AB&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Machine%20Learning%20%7C%20Python%20Developer&descSize=16&descAlignY=58&animation=fadeIn">
@@ -48,17 +47,17 @@
 
 Hello! I'm **Punith Kumar AB**, an engineering graduate in **Artificial Intelligence and Machine Learning** from GM Institute of Technology, Davanagere, Karnataka, India.
 
-I'm passionate about building practical applications and solving real-world problems using technology.
+I enjoy turning ideas into practical, user-friendly technology products—especially AI-powered applications that solve real-world problems.
 
 - 🎓 B.E. in Artificial Intelligence & Machine Learning (2026 Graduate)
 - 🐍 Python Developer with hands-on project experience
-- 🤖 Interested in Artificial Intelligence and Machine Learning
-- 📊 Exploring Data Science, Data Analytics and Visualization
-- 🧠 Learning Generative AI and Computer Vision
-- 🌐 Building web applications and interactive dashboards
-- 🚀 Open to entry-level and fresher opportunities
+- 🤖 Building AI, Machine Learning, and Computer Vision applications
+- 📊 Exploring Data Science, Analytics, and Visualization
+- 🧠 Learning Generative AI, LLMs, and RAG
+- 🌐 Developing web applications and interactive dashboards
+- 🚀 Open to internships, fresher roles, and entry-level opportunities
 - 📍 Davanagere, Karnataka, India
-- 💡 Believe in learning by building real-world projects
+- 💡 Learning by building real-world projects
 
 **My Goal:** To become a skilled AI/ML and Software Engineer by continuously learning, experimenting, and creating impactful technology solutions.
 
@@ -76,6 +75,37 @@ I'm passionate about building practical applications and solving real-world prob
 </td>
 </tr>
 </table>
+
+---
+
+## 🌐 Live Projects
+
+### AI & Machine Learning
+
+| Project | Live Demo | GitHub |
+|---|---|---|
+| 🍃 **Mulberry Leaf Disease Classifier** | [Open App](https://mulberry-leaf-disease-classifier.onrender.com/) | [Repository](https://github.com/punithkumarab/Mulberry-Leaf-Disease-Classifier) |
+| 🛡️ **CropShield AI** | — | [Repository](https://github.com/punithkumarab/CropShield-AI_2_) |
+| ⛰️ **Landslide AI** | [Open App](https://my-landslide-ai-cuqg.vercel.app/) | [Repository](https://github.com/punithkumarab/my-LandslideAI) |
+| 🩺 **MediScan AI** | [Open App](https://mediscan-ai-cdrv.vercel.app/) | — |
+| 🏥 **Health Cost Navigator** | [Open App](https://health-cost-navigator-ivory.vercel.app/) | — |
+
+### Data, Web & Analytics
+
+| Project | Live Demo | GitHub |
+|---|---|---|
+| 🌸 **Iris Classification** | — | [Repository](https://github.com/punithkumarab/IrisClassification) |
+| 📈 **Unemployment Analysis** | — | [Repository](https://github.com/punithkumarab/UnemploymentAnalysis) |
+| 🎧 **Vireo Audio Support Analytics** | — | [Repository](https://github.com/punithkumar0927-ctrl/vireo-audio-support-analytics) |
+| 🏙️ **Intelligent Civic Governance System** | [Open App](https://intelligent-civic-governance-system-xi.vercel.app/) | — |
+| 🌐 **New Liard** | [Open App](https://new-liard-eight-96.vercel.app/) | — |
+
+### Portfolio
+
+| Project | Live Demo |
+|---|---|
+| 💼 **Punith Kumar AI Portfolio** | [Open Portfolio](https://punith-kumar-ai-portfolio.vercel.app/) |
+| 🎨 **Portfolio Website** | [Open Portfolio](https://portfolionetlify-woad.vercel.app/) |
 
 ---
 
@@ -202,54 +232,6 @@ I'm passionate about building practical applications and solving real-world prob
 
 </div>
 
-<!--
-GitHub Action Setup:
-
-Create .github/workflows/snake.yml in your profile repository.
-
-Add the following workflow:
-
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Deploy Snake
-        uses: crazy-max/ghaction-github-pages@v3.2.0
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-After creating the workflow:
-1. Go to your repository's Actions tab.
-2. Enable GitHub Actions if needed.
-3. Run Generate Contribution Snake manually.
-4. Check that the output branch is created.
-5. Your snake animation will update automatically.
--->
-
 ---
 
 ## 🏆 Achievements & Certifications
@@ -284,22 +266,6 @@ I'm always interested in connecting with developers, collaborating on projects, 
 
 <a href="https://github.com/punithkumarab">
   <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<a href="https://x.com/YOUR_X_USERNAME">
-  <img src="https://img.shields.io/badge/X-Follow%20Me-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-</a>
-
-<a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/">
-  <img src="https://img.shields.io/badge/Instagram-Follow%20Me-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-
-<a href="https://www.tiktok.com/@YOUR_TIKTOK_USERNAME">
-  <img src="https://img.shields.io/badge/TikTok-Follow%20Me-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-</a>
-
-<a href="https://www.youtube.com/@YOUR_YOUTUBE_CHANNEL">
-  <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
 </a>
 
 <a href="mailto:pk2420726@gmail.com">
@@ -348,4 +314,4 @@ I'm excited to contribute to real-world projects, collaborate with talented team
 </div>
 
 <!-- Animated Waving Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer&animation=twinkling" width="100%" alt="Waving Footer"/
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer&animation=twinkling" width="100%" alt="Waving Footer"/>
