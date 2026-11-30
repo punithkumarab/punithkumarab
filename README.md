@@ -327,9 +327,15 @@ An exploratory data-analysis project analyzing unemployment trends through visua
 
 <img width="75%" src="https://streak-stats.demolab.com?user=punithkumarab&theme=radical&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=F8BBD0&dates=EF93C4&background=0D1117" alt="GitHub Streak"/>
 
-<br/><br/>
+</div>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=punithkumarab&theme=radical&hide_border=true" alt="GitHub Activity Graph"/>
+---
+
+## 📊 GitHub Activity Graph
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=punithkumarab&theme=radical" alt="GitHub Profile Summary"/>
 
 </div>
 
