@@ -389,12 +389,19 @@ I'm always interested in connecting with developers, collaborating on projects, 
   <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
+
 <br/><br/>
 
 <a href="https://portfolionetlify-woad.vercel.app/">
   <img src="https://img.shields.io/badge/🌐%20Portfolio-Explore%20My%20Work-FF69B4?style=for-the-badge" alt="Portfolio"/>
 </a>
+## 🏅 Kaggle Badges
 
+[![1 Year on Kaggle](https://img.shields.io/badge/Kaggle-1_Year_on_Kaggle-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/punithkumarab)
+[![Python Coder](https://img.shields.io/badge/Kaggle-Python_Coder-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/punithkumarab)
+[![Code Forker](https://img.shields.io/badge/Kaggle-Code_Forker-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/punithkumarab)
+[![Kaggle Community Member](https://img.shields.io/badge/Kaggle-Community_Member-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/punithkumarab)
+[![7 Day Login Streak](https://img.shields.io/badge/Kaggle-7_Day_Login_Streak-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/punithkumarab)
 </div>
 
 ---
