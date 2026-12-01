@@ -355,39 +355,15 @@ An exploratory data-analysis project analyzing unemployment trends through visua
 
 <div align="center">
 
-### 🏅 Kaggle Badges
+<img src="https://img.shields.io/badge/Oracle-OCI%202025%20Certified%20Foundations%20Associate-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
 
-[![1 Year on Kaggle](https://img.shields.io/badge/Kaggle-1_Year_on_Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/punithkumarab)
+<img src="https://img.shields.io/badge/EY%20%26%20Microsoft-AI%20Skills%20Passport-512BD4?style=for-the-badge&logo=microsoft&logoColor=white"/>
 
-[![Python Coder](https://img.shields.io/badge/Kaggle-Python_Coder-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/punithkumarab)
+<img src="https://img.shields.io/badge/Forage-Solutions%20Architecture-FF69B4?style=for-the-badge"/>
 
-[![Code Forker](https://img.shields.io/badge/Kaggle-Code_Forker-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/punithkumarab)
+<img src="https://img.shields.io/badge/Infosys%20Springboard-Python-007CC3?style=for-the-badge"/>
 
-[![Kaggle Community Member](https://img.shields.io/badge/Kaggle-Community_Member-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/punithkumarab)
-
-[![7 Day Login Streak](https://img.shields.io/badge/Kaggle-7_Day_Login_Streak-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/punithkumarab)
-
-<br/>
-
-### 🏅 Main Badges & Certifications
-
-[![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-OCI_2025_Foundations_Associate-F80000?style=for-the-badge&logo=oracle&logoColor=white)](ADD_ORACLE_CREDENTIAL_LINK)
-
-[![Google](https://img.shields.io/badge/Google-Gemini_Certified_Student-4285F4?style=for-the-badge&logo=google&logoColor=white)](ADD_GOOGLE_CREDENTIAL_LINK)
-
-[![EY & Microsoft](https://img.shields.io/badge/EY_%7C_Microsoft-AI_Skills_Passport-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)](ADD_EY_MICROSOFT_CREDENTIAL_LINK)
-
-[![NASSCOM FutureSkills Prime](https://img.shields.io/badge/NASSCOM-Yuva_AI_for_All-0F62FE?style=for-the-badge&logo=nasscom&logoColor=white)](ADD_NASSCOM_CREDENTIAL_LINK)
-
-[![HP LIFE](https://img.shields.io/badge/HP_LIFE-Ambassador-0096D6?style=for-the-badge&logo=hp&logoColor=white)](ADD_HP_LIFE_CREDENTIAL_LINK)
-
-<br/>
-
-[![Forage](https://img.shields.io/badge/Forage-Solutions_Architecture-FF69B4?style=for-the-badge)](ADD_FORAGE_CREDENTIAL_LINK)
-
-[![Infosys Springboard](https://img.shields.io/badge/Infosys_Springboard-Python-007CC3?style=for-the-badge&logo=infosys&logoColor=white)](ADD_INFOSYS_CREDENTIAL_LINK)
-
-[![Tata](https://img.shields.io/badge/Tata-GenAI_Powered_Data_Analytics-005EB8?style=for-the-badge&logo=tata&logoColor=white)](ADD_TATA_CREDENTIAL_LINK)
+<img src="https://img.shields.io/badge/Tata-GenAI%20Powered%20Data%20Analytics-005EB8?style=for-the-badge"/>
 
 </div>
 
